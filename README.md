@@ -11,6 +11,7 @@ popular champion rules against the data.
 
 ## Notebooks
 
+| Notebook | Contents |
 |---|---|
 | `01_data_prep` | Cleans the KenPom/Barttorvik/AP data, maps team names to Kaggle IDs, removes 2026 outcomes |
 | `02_champion_trends` | Tests sports-media champion trends and turns the ones that hold up into bracket rules |
