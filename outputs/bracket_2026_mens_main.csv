@@ -1,0 +1,68 @@
+Slot,Round,Pick,Seed,Chance pick reaches and wins this game
+X16,First Four,Lehigh,16,0.546
+Y11,First Four,SMU,11,0.537
+Y16,First Four,Howard,16,0.524
+Z11,First Four,Texas,11,0.512
+R1W1,Round of 64,Duke,1,0.975
+R1W2,Round of 64,Connecticut,2,0.953
+R1W3,Round of 64,Michigan St,3,0.903
+R1W4,Round of 64,Kansas,4,0.825
+R1W5,Round of 64,St John's,5,0.819
+R1W6,Round of 64,Louisville,6,0.709
+R1W7,Round of 64,UCF,10,0.424
+R1W8,Round of 64,Ohio St,8,0.513
+R1X1,Round of 64,Florida,1,0.975
+R1X2,Round of 64,Houston,2,0.965
+R1X3,Round of 64,Illinois,3,0.937
+R1X4,Round of 64,Nebraska,4,0.847
+R1X5,Round of 64,McNeese St,12,0.284
+R1X6,Round of 64,North Carolina,6,0.658
+R1X7,Round of 64,St Mary's CA,7,0.706
+R1X8,Round of 64,Clemson,8,0.505
+R1Y1,Round of 64,Michigan,1,0.975
+R1Y2,Round of 64,Iowa St,2,0.946
+R1Y3,Round of 64,Virginia,3,0.922
+R1Y4,Round of 64,Alabama,4,0.815
+R1Y5,Round of 64,Texas Tech,5,0.672
+R1Y6,Round of 64,Tennessee,6,0.659
+R1Y7,Round of 64,Santa Clara,10,0.385
+R1Y8,Round of 64,Georgia,8,0.546
+R1Z1,Round of 64,Arizona,1,0.976
+R1Z2,Round of 64,Purdue,2,0.966
+R1Z3,Round of 64,Gonzaga,3,0.974
+R1Z4,Round of 64,Arkansas,4,0.906
+R1Z5,Round of 64,High Point,12,0.279
+R1Z6,Round of 64,Texas,11,0.198
+R1Z7,Round of 64,Miami FL,7,0.616
+R1Z8,Round of 64,Villanova,8,0.568
+R2W1,Round of 32,Duke,1,0.906
+R2W2,Round of 32,Connecticut,2,0.748
+R2W3,Round of 32,Michigan St,3,0.659
+R2W4,Round of 32,Kansas,4,0.5
+R2X1,Round of 32,Florida,1,0.754
+R2X2,Round of 32,Houston,2,0.744
+R2X3,Round of 32,Illinois,3,0.676
+R2X4,Round of 32,Nebraska,4,0.492
+R2Y1,Round of 32,Michigan,1,0.854
+R2Y2,Round of 32,Iowa St,2,0.67
+R2Y3,Round of 32,Virginia,3,0.613
+R2Y4,Round of 32,Alabama,4,0.495
+R2Z1,Round of 32,Arizona,1,0.882
+R2Z2,Round of 32,Purdue,2,0.724
+R2Z3,Round of 32,Gonzaga,3,0.767
+R2Z4,Round of 32,Arkansas,4,0.56
+R3W1,Sweet 16,Duke,1,0.792
+R3W2,Sweet 16,Connecticut,2,0.472
+R3X1,Sweet 16,Florida,1,0.548
+R3X2,Sweet 16,Houston,2,0.508
+R3Y1,Sweet 16,Michigan,1,0.712
+R3Y2,Sweet 16,Iowa St,2,0.42
+R3Z1,Sweet 16,Arizona,1,0.741
+R3Z2,Sweet 16,Purdue,2,0.43
+R4W1,Elite 8,Duke,1,0.603
+R4X1,Elite 8,Houston,2,0.308
+R4Y1,Elite 8,Michigan,1,0.499
+R4Z1,Elite 8,Arizona,1,0.489
+R5WX,Final Four,Duke,1,0.437
+R5YZ,Final Four,Arizona,1,0.303
+R6CH,Championship,Duke,1,0.268
