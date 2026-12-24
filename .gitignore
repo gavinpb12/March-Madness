@@ -1,0 +1,10 @@
+# Kaggle competition data
+data/**/*.csv
+data/**/*.xlsx
+!data/results_2026_mens.csv
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.vscode/
